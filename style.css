@@ -10,6 +10,7 @@ html {
 body {
     background-color: #FAF3E1;
     max-width: 1400px;
+    margin: 0 auto;
 }
 
 a {
@@ -24,6 +25,10 @@ nav {
     align-items: center;
     padding: 0 50px;
     height: 80px;
+    border-bottom: 1px solid #F5E7C6;
+    position: sticky;
+    top: 0;
+    background-color: #FAF3E1;
 }
 
 nav .left a {
@@ -67,13 +72,6 @@ nav .right a:hover {
 
 }
 
-/* .hero_section .text p {
-    font-size: 18px;
-    border: #222222 2px solid;
-    border-radius: 10px;
-    padding: 10px;
-    
-} */
 .hero_section .head_shot img {
     border-radius: 50%;
     width: 350px;
@@ -83,7 +81,7 @@ nav .right a:hover {
 /*Skills*/
 .skills_section {
     padding: 0 50px;
-    margin-bottom: 100px;
+    margin-bottom: 90px;
 }
 
 .skills_section h2 {
@@ -93,7 +91,7 @@ nav .right a:hover {
 
 .skills_section .text {
     text-align: center;
-     margin-top:20px;
+    margin-top: 20px;
     margin-bottom: 20px;
 }
 
@@ -115,6 +113,19 @@ nav .right a:hover {
     border-radius: 5px;
 }
 
+.skills_section .cells .cell:hover {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 200px;
+    padding: 10px 20px;
+    margin: 10px;
+    border: 1.5px #2E6DA4 solid;
+    border-radius: 5px;
+    transform: translateY(-3px)
+}
+
 .skills_section .cells img {
     width: 30px;
     height: 30px;
@@ -133,6 +144,7 @@ nav .right a:hover {
     display: flex;
     flex-direction: column;
     align-items: center;
+    margin-bottom: 90px;
 }
 
 .resume_section h2 {
@@ -157,37 +169,43 @@ nav .right a:hover {
     width: 40%;
     font-size: 16px;
     line-height: 1.8;
-    margin-top:20px;
+    margin-top: 20px;
 }
 
 /*Contact*/
-.contact_section{
+.contact_section {
     padding: 0 50px;
     margin-bottom: 100px;
 }
 
-.contact_section h2{
+.contact_section h2 {
     font-size: 35px;
 }
 
 
-.contact_section .group{
+.contact_section .group {
     display: flex;
     gap: 50px;
 }
 
-.contact_section .group .text{
-    margin-top:20px;
-    flex:3;
+.contact_section .group .text {
+    margin-top: 20px;
+    flex: 3;
 }
 
-.contact_section form{
+.contact_section form {
     display: flex;
     flex-direction: column;
-    flex:2;
+    flex: 2;
 }
 
-.contact_section form input, textarea{
+.contact_section form label {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.contact_section form input,
+textarea {
     display: flex;
     flex-direction: column;
     border: 2px solid #2E6DA4;
@@ -197,19 +215,20 @@ nav .right a:hover {
     resize: none;
 }
 
-.contact_section form button{
-   font-size: 16px;
-   color:#FAF3E1;
-   background-color: #2E6DA4;
-   border: none;
-   height: 50px;
-   cursor: pointer;
-   transition: 0.1s;
+.contact_section form button {
+    font-size: 16px;
+    color: #FAF3E1;
+    background-color: #2E6DA4;
+    border: none;
+    height: 50px;
+    cursor: pointer;
+    transition: 0.1s;
 }
 
-.contact_section form button:hover{
-   filter: brightness(0.8);
+.contact_section form button:hover {
+    filter: brightness(0.8);
 }
+
 @media screen and (max-width:740px) {
     .hero_section {
         flex-direction: column-reverse;
@@ -220,20 +239,22 @@ nav .right a:hover {
     }
 
     .resume_content {
-   flex-direction: column-reverse;
-}
-.resume_content embed {
-    width: 90%;
-    height: 500px;
-}
-.resume_content p {
-    width: 90%;
-    font-size: 16px;
-}
+        flex-direction: column-reverse;
+    }
 
-.contact_section .group{
-    flex-direction: column;
-}
+    .resume_content embed {
+        width: 90%;
+        height: 500px;
+    }
+
+    .resume_content p {
+        width: 90%;
+        font-size: 16px;
+    }
+
+    .contact_section .group {
+        flex-direction: column;
+    }
 
 }
 
